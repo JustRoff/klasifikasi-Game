@@ -1,0 +1,501 @@
+Genre,Platform,Graphics_Score,Story_Score,Gameplay_Score,Difficulty_Level,Age_Rating,Price,Release_Year,Publisher,User_Rating
+Horor,Switch,6.3,11.8,8.0,Easy,M,60.23,2020,Sqare Enix,High
+Sports,Switch,6.1,7.0,7.6,Normal,M,72.31,2025,EAA,Medium
+Horror,PC,13.10019736098154,8.0,5.0,Normal,M,41.3,2022,Sqare Enix,High
+Horor,Xbox,7.4,10.6,9.1,Normal,T,53.59,2020,Ubsoft,High
+Puzzle,PlayStation,,5.2,9.4,Expert,T,57.5,2019,EAA,Medium
+Puzle,PC,6.5,7.1,6.2,Expert,T,57.08,2020,Square Enix,Medium
+Horror,PlayStation,6.3,6.5,8.7,Normal,T,51.14,2025,Capcom,Medium
+Horror,PlayStation,7.0,6.8,6.5,Hard,T,61.14,2018,Capcom,Medium
+Horor,Xbox,7.8,6.6,7.4,Normal,M,57.23,2024,Square Enix,Medium
+RPG,PlayStation,8.9,5.5,6.1,Hard,E,31.44,2020,Square Enix,Medium
+Puzzle,PlayStation,,7.4,10.1,Hard,M,63.04,2021,Square Enix,High
+Horor,Xbox,8.5,4.9,6.8,Expert,E,-2.191181039978286,2018,EA,Medium
+Puzzle,PlayStation,6.2,9.0,7.4,Hard,T,38.55,2022,EAA,High
+Puzzle,PlayStation,7.5,8.2,6.3,Normal,E,50.57,2021,Capcom,Medium
+Puzle,PlayStation,11.1,6.0,9.6,Expert,M,60.25,2019,EAA,High
+Horror,PC,9.0,6.1,9.7,Easy,M,46.86,2024,Sqare Enix,High
+Sports,PC,6.8,7.6,9.3,Easy,E,66.09,2019,Capcom,High
+Puzle,PC,9.9,5.4,8.4,Expert,T,85.46,2024,EA,High
+Puzle,Xbox,6.9,10.6,6.4,Normal,T,38.21,2024,Square Enix,High
+Puzzle,Switch,6.5,7.7,8.3,Easy,M,29.28,2019,Ubsoft,Medium
+Acrion,PlayStation,9.6,7.8,7.2,Easy,E,54.56,2021,Square Enix,High
+Horror,PlayStation,5.5,8.4,8.9,Hard,T,60.82,2021,Square Enix,High
+RPG,Xbox,4.6,5.8,8.7,Hard,T,46.54,2024,EA,Medium
+Puzle,PlayStation,8.9,9.2,6.4,Normal,M,71.8,2021,EAA,High
+Sports,PC,7.5,7.2,8.4,Expert,T,29.92,2024,Capcom,High
+Acrion,Switch,7.7,8.9,8.1,Normal,E,60.39,2025,Square Enix,High
+Acrion,Mobile,7.0,,3.6,Expert,M,40.91,2024,Capcom,Medium
+RPG,PlayStation,7.1,9.6,8.2,Easy,M,75.79,2025,Ubisoft,High
+Puzle,PC,14.86908476148119,7.8,6.6,Hard,E,79.89,2018,Sqare Enix,High
+Sports,Mobile,,11.4,6.0,Normal,M,38.5,2023,EAA,High
+Horror,Switch,6.9,6.3,6.1,Normal,T,41.76,2018,Capcom,Medium
+Action,Mobile,6.9,7.4,7.0,Expert,T,-3.5270881049381835,2019,Ubsoft,Medium
+Sports,PC,6.3,4.9,7.8,Expert,E,44.19,2023,Sqare Enix,Medium
+RPG,Mobile,6.7,5.9,5.4,Normal,T,49.32,2020,Ubsoft,Medium
+Acrion,Xbox,3.7,8.2,7.4,Expert,E,50.38,2019,Square Enix,Medium
+Horror,Mobile,8.5,9.3,7.9,Normal,E,21.2,2022,Sqare Enix,High
+Sports,PlayStation,8.1,12.9,9.6,Normal,T,49.79,2018,Capcom,
+Action,PlayStation,7.4,6.8,5.8,Normal,E,39.65,2021,Sqare Enix,Medium
+Action,Xbox,,5.1,6.7,Easy,T,42.6,2018,Square Enix,Medium
+Puzzle,PC,7.9,8.5,7.5,Expert,M,71.65,2021,EA,High
+Puzzle,PlayStation,6.4,4.7,8.7,Hard,M,31.15,2023,EAA,Medium
+Horor,Switch,6.7,8.1,6.8,Hard,E,62.2,2022,Ubsoft,Medium
+RPG,PlayStation,8.3,6.0,8.8,Expert,T,45.82,2023,Square Enix,High
+Puzle,PlayStation,7.8,7.4,4.7,Normal,T,45.8,2022,EA,Medium
+Sports,PC,10.6,9.2,5.6,Hard,M,61.86,2018,Sqare Enix,High
+Sports,Mobile,9.9,6.8,7.7,Hard,M,55.1,2021,Sqare Enix,High
+Puzle,PlayStation,8.9,8.9,5.4,Expert,T,58.56,2023,Square Enix,High
+Horor,Xbox,6.4,8.7,5.7,Hard,E,64.52,2022,Capcom,Medium
+Acrion,Mobile,6.7,,6.5,Normal,M,45.03,2024,Sqare Enix,Medium
+Acrion,Switch,6.0,5.2,8.2,Expert,E,40.82,2019,Capcom,Medium
+Horor,PC,7.9,3.9,4.7,Normal,E,33.72,2019,Capcom,Medium
+Acrion,Switch,3.4,11.0,7.4,Hard,M,37.62,2023,EAA,Medium
+Puzzle,Mobile,,6.8,8.5,Hard,E,94.24,2021,Capcom,High
+Sports,Mobile,7.0,10.6,6.9,Normal,E,68.67,2024,Ubisoft,High
+Horor,Mobile,5.2,3.7,6.7,Easy,T,29.73,2023,EAA,Medium
+Sports,Switch,8.7,5.9,7.7,Hard,E,30.16,2018,EA,Medium
+Puzle,Mobile,5.8,8.6,7.0,Easy,T,57.23,2022,EA,Medium
+Action,Switch,7.9,7.4,9.0,Hard,M,58.21,2025,Sqare Enix,High
+Puzzle,Mobile,11.7,,5.8,Easy,M,58.23,2018,Sqare Enix,High
+Horror,Xbox,5.1,4.5,7.1,Easy,T,46.18,2019,Capcom,Medium
+Puzzle,Mobile,7.3,9.8,7.5,Easy,M,48.12,2022,EAA,High
+Horor,Switch,6.9,,6.7,Normal,E,54.92,2023,EAA,Medium
+Horror,PlayStation,6.6,7.8,3.5,Easy,E,51.29,2018,Ubisoft,Medium
+Action,Mobile,8.6,5.6,7.0,Easy,E,16.71,2020,Capcom,Medium
+Horor,PlayStation,9.2,7.6,8.4,Easy,M,46.55,2025,Ubisoft,High
+RPG,Xbox,8.7,6.4,8.2,Hard,E,37.23,2021,Capcom,High
+Sports,PC,6.4,3.7,7.7,Easy,M,52.63,2024,Ubsoft,Medium
+Action,Xbox,11.2,6.9,5.8,Hard,E,94.78,2024,Ubsoft,High
+Sports,Mobile,4.8,6.7,7.7,Easy,T,55.51,2021,Square Enix,Medium
+Acrion,PlayStation,6.0,9.1,6.5,Easy,M,45.3,2020,Capcom,Medium
+RPG,PlayStation,7.8,2.5,7.7,Normal,M,63.83,2019,EAA,Medium
+RPG,Switch,7.6,7.5,7.4,Hard,E,57.24,2022,Sqare Enix,Medium
+Action,PlayStation,8.2,4.7,5.9,Easy,M,56.3,2021,EA,Medium
+RPG,Switch,9.9,7.6,6.0,Hard,M,59.1,2020,Square Enix,High
+Horror,PC,7.3,7.7,7.7,Hard,T,80.85,2023,Sqare Enix,High
+RPG,Mobile,,6.8,6.9,Expert,T,33.04,2025,Ubsoft,Medium
+Sports,Switch,6.6,8.6,6.1,Normal,E,57.1,2024,Capcom,Medium
+Sports,PC,8.4,4.5,6.0,Normal,T,36.1,2025,Square Enix,Medium
+Horor,PlayStation,7.0,9.2,6.8,Normal,E,58.33,2020,Capcom,High
+Sports,PlayStation,7.0,5.6,9.2,Expert,E,36.22,2025,Ubsoft,Medium
+Horor,PC,8.3,3.9,6.5,Expert,E,43.74,2019,Square Enix,Medium
+Sports,PlayStation,9.1,6.5,7.2,Normal,M,45.57,2019,Ubsoft,High
+Horror,PC,4.2,,7.3,Expert,T,64.64,2018,Ubisoft,Medium
+Puzle,Switch,8.0,7.5,5.7,Expert,E,63.78,2021,Ubsoft,Medium
+Horor,Switch,7.1,6.5,4.9,Expert,T,31.31,2018,EAA,Medium
+Puzzle,PC,8.9,9.5,5.9,Normal,E,50.82,2025,EAA,High
+Acrion,Switch,7.1,8.3,7.5,Normal,T,39.36,2024,Capcom,High
+Action,Switch,9.5,4.2,7.3,Normal,T,31.12,2020,EA,Medium
+Sports,Switch,6.5,5.3,8.1,Expert,E,46.74,2022,Ubsoft,Medium
+RPG,Xbox,4.2,8.0,7.3,Normal,M,45.37,2025,Sqare Enix,Medium
+Puzle,Mobile,9.1,8.7,7.1,Expert,T,86.4,2022,EAA,High
+Sports,PlayStation,6.2,9.4,6.4,Easy,M,56.49,2019,EA,Medium
+RPG,Xbox,5.1,9.4,8.3,Expert,M,29.34,2022,Ubisoft,High
+Acrion,Switch,7.5,6.8,6.0,Hard,E,41.53,2022,Square Enix,Medium
+Acrion,PC,7.1,7.7,5.8,Normal,E,65.32,2024,Square Enix,Medium
+Acrion,Switch,8.7,9.6,7.9,Normal,E,81.33,2022,EAA,High
+RPG,Mobile,8.8,6.4,5.5,Hard,T,26.21,2025,EA,Medium
+Sports,Switch,7.6,7.8,10.3,Expert,E,21.8,2020,EAA,High
+Acrion,PC,6.2,6.3,7.3,Easy,E,78.06,2022,Square Enix,Medium
+Horror,Mobile,7.9,5.9,7.7,Hard,T,55.84,2023,Ubsoft,Medium
+Horor,Switch,7.7,7.1,6.1,Hard,T,36.98,2022,EA,Medium
+RPG,Mobile,8.4,5.6,6.8,Expert,E,58.02,2022,Capcom,Medium
+RPG,PlayStation,6.2,6.7,6.6,Normal,E,10.46,2018,Ubsoft,Medium
+Sports,PlayStation,6.9,4.9,6.5,Expert,E,50.05,2020,Ubsoft,Medium
+RPG,Switch,8.3,6.6,8.0,Hard,E,54.92,2025,Ubsoft,High
+RPG,Mobile,9.4,7.9,6.6,Hard,M,63.86,2019,Capcom,High
+Acrion,PC,8.9,5.8,8.5,Normal,M,34.79,2018,Ubisoft,High
+Sports,Switch,7.6,7.0,10.7,Normal,E,51.29,2025,Sqare Enix,High
+Acrion,PlayStation,6.8,7.3,6.8,Normal,M,36.12,2021,EAA,Medium
+Horor,PlayStation,8.1,7.9,7.4,Expert,T,53.83,2020,Square Enix,High
+Puzle,Switch,,6.7,7.7,Normal,M,36.57,2023,EAA,Medium
+Horor,Mobile,6.3,9.2,9.6,Hard,M,43.88,2020,EA,High
+Puzle,PlayStation,9.8,2.8,7.1,Hard,E,35.06,2021,Ubisoft,Medium
+Acrion,Mobile,8.1,12.9,6.1,Easy,M,59.77,2021,EA,High
+Horor,PlayStation,7.0,5.3,5.6,Expert,M,-10.55503002109683,2021,EAA,Medium
+Sports,PlayStation,8.7,7.8,7.1,Easy,M,46.48,2024,Square Enix,High
+Action,Xbox,,5.1,6.6,Hard,M,50.57,2019,Capcom,Medium
+Acrion,PlayStation,12.900401362766882,8.3,9.8,Easy,T,28.27,2022,EAA,
+Puzle,PC,6.9,7.6,9.5,Hard,E,45.5,2020,Ubsoft,High
+Horror,Switch,6.7,5.7,5.9,Easy,E,49.25,2025,EAA,Medium
+Puzle,Switch,8.9,9.1,6.3,Normal,T,89.31,2024,Ubsoft,High
+Horror,Mobile,9.0,6.7,7.3,Easy,M,33.32,2025,Capcom,High
+RPG,PlayStation,9.6,8.1,9.0,Normal,T,71.96,2022,EAA,High
+Horor,PC,9.0,5.2,7.3,Normal,M,64.95,2022,Ubisoft,Medium
+Horror,Mobile,5.1,6.9,6.4,Expert,T,54.21,2023,Ubisoft,Medium
+Puzle,Xbox,7.9,11.0,7.1,Normal,E,76.38,2021,EA,High
+RPG,Mobile,5.9,8.9,6.4,Normal,E,55.58,2019,Capcom,Medium
+Action,Mobile,6.7,7.6,8.0,Easy,E,55.84,2023,Ubisoft,Medium
+Sports,PlayStation,7.8,6.1,6.3,Hard,M,49.2,2018,EAA,Medium
+Sports,Xbox,8.8,,6.5,Expert,M,68.35,2024,Capcom,High
+Sports,Mobile,6.2,7.4,8.7,Normal,T,66.45,2024,Square Enix,Medium
+Horror,PC,4.0,7.9,6.2,Expert,T,40.61,2019,Ubsoft,Medium
+Action,PC,,4.8,5.3,Easy,E,30.21,2022,EAA,Medium
+Horror,Switch,11.5,8.3,7.3,Normal,M,46.96,2025,Ubsoft,High
+Horor,Xbox,7.2,4.8,6.7,Easy,T,38.0,2024,Ubsoft,Medium
+Horror,Xbox,7.6,10.3,7.9,Expert,M,49.05,2019,Capcom,High
+Action,Switch,10.2,5.5,7.6,Easy,M,68.56,2024,Capcom,High
+Action,Mobile,8.4,7.6,7.2,Expert,E,43.14,2024,EA,High
+Horor,Xbox,,9.0,7.1,Easy,E,49.36,2021,Ubsoft,High
+Action,PC,8.2,,6.2,Expert,M,50.87,2018,EA,Medium
+Puzle,PC,,7.7,7.3,Hard,M,62.73,2021,Ubsoft,Medium
+Action,PlayStation,5.8,9.9,8.3,Easy,M,16.3,2018,EA,High
+Sports,Xbox,,8.1,5.9,Easy,M,40.9,2024,EA,Medium
+Puzle,Mobile,,7.7,7.2,Hard,E,53.17,2023,Square Enix,Medium
+Puzle,Switch,7.8,3.6,8.5,Hard,T,68.0,2025,EA,Medium
+Horor,Switch,7.7,5.1,7.9,Easy,E,42.62,2022,Capcom,Medium
+Puzzle,Mobile,7.4,9.1,8.9,Hard,T,21.85,2024,EA,High
+Puzzle,PlayStation,8.7,8.1,6.5,Normal,M,59.3,2018,Ubsoft,High
+Action,Switch,,8.4,4.8,Expert,T,40.47,2018,EA,Medium
+Puzle,Xbox,12.00869150998212,8.3,7.5,Expert,E,32.16,2018,Ubisoft,High
+Puzzle,PlayStation,6.6,9.6,7.7,Expert,E,40.63,2024,Sqare Enix,High
+Puzzle,Xbox,7.3,6.5,9.0,Normal,M,47.23,2019,Ubsoft,High
+Action,PC,9.1,7.2,8.7,Hard,E,40.93,2023,Ubisoft,High
+Puzzle,PlayStation,6.6,4.9,7.9,Hard,M,16.92,2019,Ubsoft,Medium
+Horror,Switch,8.8,4.4,8.2,Easy,E,63.46,2022,Capcom,Medium
+RPG,PlayStation,,3.7,7.0,Hard,E,69.12,2024,Sqare Enix,Medium
+Horor,PlayStation,7.2,5.2,5.6,Easy,M,59.77,2018,Sqare Enix,Medium
+RPG,PlayStation,8.4,10.1,7.4,Normal,T,32.93,2023,Capcom,High
+Action,PlayStation,,,8.5,Expert,E,46.98,2023,Sqare Enix,High
+Sports,Xbox,6.3,6.4,8.1,Expert,T,49.9,2020,Capcom,Medium
+Horor,PC,5.2,4.4,8.3,Expert,E,-13.513422417260667,2022,Ubisoft,Medium
+Action,Mobile,7.1,5.8,6.6,Hard,E,60.03,2025,Square Enix,Medium
+Puzle,PlayStation,5.8,7.3,6.9,Easy,E,38.99,2025,Ubsoft,Medium
+Sports,Switch,,5.6,7.8,Easy,E,51.23,2023,Capcom,Medium
+RPG,PlayStation,7.5,9.2,6.5,Normal,T,56.86,2024,Ubsoft,High
+Action,Switch,5.5,10.1,6.5,Hard,T,71.84,2018,Ubisoft,Medium
+Puzle,Xbox,8.7,2.5,7.6,Normal,E,60.57,2018,Square Enix,Medium
+Horor,Switch,7.3,5.6,8.2,Easy,E,61.84,2023,Ubisoft,Medium
+Horor,Mobile,9.1,7.1,6.9,Easy,T,51.26,2019,Sqare Enix,High
+Acrion,PC,,9.3,5.7,Expert,M,71.16,2022,Ubsoft,Medium
+Puzle,Switch,6.0,6.1,6.2,Hard,M,56.15,2018,EAA,Medium
+Horror,Switch,8.3,7.0,7.5,Easy,T,37.08,2023,Square Enix,High
+Puzzle,PC,6.3,4.7,7.4,Expert,E,71.05,2018,Sqare Enix,Medium
+Sports,Mobile,7.3,3.9,7.5,Hard,E,60.47,2025,Square Enix,Medium
+Puzle,PlayStation,7.5,9.9,7.9,Normal,M,43.35,2023,Sqare Enix,High
+Acrion,Switch,7.7,3.4,7.2,Hard,M,42.81,2022,Ubisoft,Medium
+Puzzle,PC,6.5,11.7,7.5,Hard,T,54.45,2023,Capcom,High
+Puzzle,Xbox,7.7,8.5,7.1,Easy,M,56.95,2020,Ubsoft,High
+Action,PC,12.708420181441372,8.4,8.7,Easy,T,52.96,2023,EA,High
+Puzzle,Xbox,8.5,8.2,9.1,Hard,M,54.67,2023,EA,High
+Horror,Mobile,7.3,6.5,5.7,Easy,M,75.5,2024,Ubisoft,Medium
+Horor,PlayStation,7.7,,6.9,Easy,M,66.07,2025,Ubsoft,Medium
+Acrion,PC,11.4,6.6,7.2,Easy,E,52.86,2022,Ubsoft,High
+Puzzle,Switch,5.8,8.1,6.9,Expert,E,64.12,2024,Ubisoft,Medium
+Action,Mobile,9.6,6.9,9.5,Expert,E,34.51,2023,Ubsoft,High
+Horror,PC,3.5,5.1,7.5,Hard,M,55.97,2022,Capcom,Medium
+RPG,Switch,4.4,5.3,6.2,Easy,T,77.14,2020,Ubisoft,Medium
+Horor,PC,5.6,5.0,8.0,Expert,T,46.73,2022,Capcom,Medium
+Horor,Xbox,5.7,8.9,7.6,Hard,T,37.29,2018,Ubsoft,Medium
+Acrion,PC,14.828539330159185,5.8,7.6,Easy,T,40.22,2024,Ubisoft,High
+Horor,PC,7.9,3.2,9.6,Normal,E,33.66,2022,Ubsoft,Medium
+Puzzle,PC,7.1,7.8,7.7,Easy,E,38.23,2025,Ubisoft,High
+Action,Mobile,7.3,10.0,6.8,Easy,M,44.44,2020,Ubsoft,High
+Horor,PC,8.3,8.5,4.7,Expert,M,28.92,2021,Capcom,Medium
+Horor,Switch,8.7,5.8,7.0,Hard,T,50.23,2023,EAA,Medium
+RPG,Xbox,5.5,3.8,8.9,Hard,E,63.53,2022,Capcom,Medium
+RPG,Xbox,7.0,6.7,7.1,Expert,T,36.38,2023,Ubsoft,Medium
+Sports,PC,7.4,,4.3,Easy,M,72.79,2019,Ubisoft,Medium
+Horror,Mobile,8.2,5.1,6.6,Normal,M,57.66,2018,EA,Medium
+Puzzle,Mobile,6.3,8.1,8.5,Easy,T,65.46,2024,Capcom,High
+Horor,Switch,7.4,10.7,7.9,Easy,M,40.13,2018,Capcom,High
+Puzle,PC,7.5,,6.1,Normal,T,62.82,2019,Sqare Enix,Medium
+Horor,Xbox,6.4,7.3,6.5,Expert,E,33.62,2019,EA,Medium
+Action,Mobile,6.4,5.1,6.7,Hard,T,63.35,2024,Ubsoft,Medium
+Sports,PC,7.6,9.8,6.3,Expert,E,52.58,2022,EAA,High
+Horror,Mobile,7.3,6.8,4.6,Expert,E,58.3,2019,Ubisoft,Medium
+Puzle,Mobile,8.3,5.8,8.2,Easy,M,32.37,2021,Sqare Enix,Medium
+Sports,Xbox,,7.1,8.8,Hard,M,36.57,2023,Ubsoft,High
+Acrion,PlayStation,7.0,7.9,5.2,Hard,M,58.96,2023,Square Enix,Medium
+Horror,Switch,7.2,7.3,8.8,Expert,T,35.77,2020,EAA,High
+Horor,Switch,8.7,9.4,7.1,Normal,T,56.95,2025,Capcom,High
+Horor,Xbox,6.1,7.8,8.8,Expert,M,29.49,2019,Square Enix,High
+Horror,Mobile,7.9,6.4,7.2,Normal,T,62.72,2019,Capcom,Medium
+Horor,PC,7.9,7.8,7.4,Hard,M,31.51,2021,Capcom,High
+Puzzle,Mobile,10.0,8.0,7.7,Expert,T,58.28,2018,Square Enix,High
+Horror,Xbox,6.0,4.4,6.2,Easy,E,59.38,2018,EAA,Medium
+Sports,Switch,6.5,9.3,8.8,Expert,E,39.55,2023,Square Enix,High
+Horror,Mobile,6.1,6.4,5.7,Hard,M,58.73,2023,Ubsoft,Medium
+Puzle,Switch,5.0,,6.7,Easy,T,53.91,2022,Sqare Enix,Medium
+Horor,PC,10.1,8.5,7.9,Easy,T,41.92,2024,Sqare Enix,High
+Puzzle,Switch,14.591820864740077,8.5,6.5,Normal,E,34.87,2025,Square Enix,High
+Puzzle,Switch,6.3,5.6,8.2,Easy,E,20.56,2021,Ubsoft,Medium
+Acrion,PlayStation,9.5,8.6,9.0,Easy,M,55.24,2024,Sqare Enix,High
+Sports,PlayStation,4.9,5.9,8.5,Expert,E,26.53,2024,Ubsoft,Medium
+RPG,PlayStation,8.6,10.6,4.7,Hard,M,51.43,2020,Ubsoft,High
+RPG,Switch,5.4,5.3,7.4,Normal,E,46.05,2024,Capcom,Medium
+Horror,Xbox,9.4,7.5,8.5,Expert,E,60.19,2020,Sqare Enix,High
+Acrion,Switch,4.2,5.4,5.5,Easy,T,45.47,2024,Sqare Enix,Medium
+Action,Xbox,4.9,11.4,8.1,Easy,E,45.06,2021,Capcom,High
+Horror,Xbox,6.7,4.5,8.1,Normal,E,60.98,2020,Square Enix,Medium
+Acrion,PlayStation,9.0,8.0,5.6,Hard,M,55.03,2018,Capcom,High
+Sports,Mobile,7.5,5.5,8.3,Normal,E,54.74,2020,Sqare Enix,Medium
+Sports,PC,7.0,6.3,7.6,Expert,M,57.04,2020,Sqare Enix,Medium
+Sports,PlayStation,9.5,7.9,8.0,Normal,E,26.97,2021,EAA,High
+Sports,PlayStation,10.7,9.4,5.9,Easy,E,61.35,2021,Square Enix,High
+Sports,Mobile,8.5,10.2,7.4,Expert,M,59.19,2020,Capcom,High
+Acrion,PC,6.6,3.9,5.0,Easy,T,34.75,2025,Ubisoft,Medium
+Acrion,Switch,6.9,7.5,4.2,Hard,M,46.34,2019,Ubisoft,Medium
+Puzzle,Switch,5.6,9.9,7.4,Easy,M,49.41,2025,Square Enix,High
+Puzle,PlayStation,7.7,3.6,8.6,Easy,M,47.98,2021,Capcom,Medium
+RPG,PC,5.1,,7.5,Normal,T,55.01,2025,Capcom,Medium
+Horor,PlayStation,8.3,7.0,7.1,Easy,E,71.47,2025,Ubsoft,Medium
+Sports,Xbox,10.5,7.8,7.0,Expert,M,66.23,2022,Sqare Enix,High
+Action,PlayStation,8.6,5.5,6.0,Expert,M,30.32,2022,EA,Medium
+Horor,PlayStation,6.8,4.1,6.9,Hard,T,59.33,2018,EAA,Medium
+Acrion,Switch,8.3,3.2,7.7,Expert,M,69.93,2024,Square Enix,Medium
+Action,Switch,9.9,9.0,6.6,Normal,E,55.8,2020,EA,High
+Action,Switch,9.9,9.2,8.2,Hard,T,66.36,2019,EA,High
+Action,Xbox,6.0,7.6,7.5,Expert,E,80.18,2018,Square Enix,Medium
+Puzzle,Switch,8.3,5.9,7.6,Normal,E,65.36,2020,Capcom,Medium
+Acrion,PC,7.3,3.8,8.4,Expert,T,53.74,2025,Square Enix,Medium
+Action,Mobile,8.7,8.1,6.5,Expert,M,65.68,2021,EA,High
+Sports,PC,8.1,4.8,8.1,Easy,E,52.17,2022,Sqare Enix,Medium
+Horror,PC,3.9,5.6,6.7,Expert,E,50.36,2023,EAA,Medium
+Action,Switch,7.0,5.8,7.6,Expert,E,44.73,2019,EAA,Medium
+Puzzle,Mobile,7.8,6.6,6.4,Normal,E,73.45,2025,Sqare Enix,Medium
+Horor,Mobile,5.3,5.5,6.0,Normal,T,37.72,2023,Sqare Enix,Medium
+Acrion,Mobile,8.4,7.1,7.3,Easy,T,72.99,2022,Capcom,High
+Puzle,Xbox,5.2,5.8,4.7,Expert,E,57.5,2025,Ubisoft,Medium
+Puzzle,Switch,6.3,8.4,6.8,Easy,M,29.01,2024,Square Enix,Medium
+Action,Mobile,9.5,,5.1,Expert,E,55.51,2024,EAA,Medium
+Acrion,Xbox,6.2,7.2,8.2,Hard,M,18.5,2023,Sqare Enix,Medium
+Horror,PlayStation,8.4,7.9,8.6,Hard,E,59.38,2021,Square Enix,High
+Action,PlayStation,4.9,11.2,6.1,Easy,M,63.28,2025,EAA,Medium
+Puzzle,Xbox,10.6,4.7,7.8,Easy,E,41.11,2020,Sqare Enix,High
+RPG,Xbox,7.0,4.5,8.4,Easy,M,51.85,2025,EAA,Medium
+Sports,Switch,7.6,8.4,8.4,Normal,E,79.31,2021,Capcom,High
+Puzle,Switch,7.8,10.9,7.5,Normal,E,42.41,2025,Ubisoft,High
+Horor,PlayStation,8.4,6.5,8.2,Normal,M,34.12,2023,Ubisoft,High
+Puzzle,Mobile,5.2,10.5,6.4,Easy,T,72.22,2021,Sqare Enix,Medium
+Acrion,PlayStation,7.5,7.2,7.3,Expert,M,79.44,2022,EAA,Medium
+Puzle,Mobile,6.5,5.6,6.6,Hard,T,50.06,2019,Capcom,Medium
+Puzle,Mobile,5.0,5.0,6.2,Easy,E,65.17,2021,Ubsoft,Medium
+Puzle,Switch,9.0,8.3,7.2,Normal,M,70.12,2025,Square Enix,High
+Action,PC,7.0,5.2,7.7,Normal,M,38.86,2022,Square Enix,Medium
+Sports,PC,7.9,,8.7,Easy,M,42.72,2019,EA,High
+Action,Xbox,7.8,10.2,7.5,Easy,T,68.46,2024,Capcom,High
+Acrion,Switch,7.0,6.4,8.0,Normal,T,75.28,2020,EAA,Medium
+Action,Mobile,10.5,9.6,8.0,Expert,E,58.44,2023,EA,High
+RPG,PC,7.4,4.6,10.7,Normal,T,-0.9571216584729711,2025,Sqare Enix,High
+Sports,Mobile,5.2,5.9,4.8,Normal,T,79.81,2025,EAA,Medium
+Sports,PC,6.9,4.2,6.3,Easy,E,42.04,2024,EA,Medium
+Acrion,PC,8.2,7.1,9.1,Expert,M,44.97,2020,Ubisoft,High
+Horor,PC,8.3,8.6,6.7,Normal,M,55.14,2024,Square Enix,High
+RPG,Switch,5.9,7.2,8.4,Normal,E,73.31,2018,EAA,Medium
+Puzzle,PlayStation,8.9,9.5,7.5,Hard,M,62.81,2024,EA,High
+Action,Mobile,4.9,5.5,9.9,Easy,T,56.22,2022,Ubisoft,Medium
+Horror,Switch,9.2,7.5,5.8,Hard,E,56.95,2019,Capcom,Medium
+Action,Switch,5.5,5.9,8.8,Hard,E,50.65,2025,EA,Medium
+Puzle,Switch,7.2,,9.5,Normal,E,58.37,2024,Sqare Enix,High
+Action,Switch,9.1,8.0,5.9,Easy,M,12.06,2025,Sqare Enix,High
+Puzzle,Switch,7.7,8.2,8.2,Expert,E,45.55,2021,Sqare Enix,High
+Action,Xbox,8.7,4.9,5.9,Normal,E,53.62,2020,EAA,Medium
+RPG,Mobile,8.4,5.2,7.2,Expert,E,32.73,2024,Square Enix,Medium
+RPG,Switch,9.4,5.6,6.9,Expert,M,55.79,2019,EA,Medium
+Sports,Mobile,9.1,6.5,4.1,Easy,T,46.93,2022,Capcom,Medium
+Acrion,Xbox,6.8,7.2,7.8,Hard,E,76.33,2018,EA,Medium
+Horor,Xbox,8.4,8.4,7.4,Easy,T,73.6,2025,Square Enix,High
+Horror,Mobile,5.2,5.3,9.1,Expert,M,43.01,2020,Ubisoft,Medium
+Puzle,PC,7.4,3.8,8.0,Normal,M,47.74,2023,Square Enix,Medium
+Action,PlayStation,8.7,11.3,10.2,Expert,M,48.89,2019,Sqare Enix,
+Action,PC,7.7,4.7,7.3,Normal,M,43.23,2023,EAA,Medium
+Puzzle,PC,8.2,8.7,7.1,Normal,T,52.93,2019,Ubisoft,High
+Acrion,PC,7.2,7.1,7.0,Easy,E,38.63,2019,EAA,Medium
+RPG,Switch,9.2,7.5,6.6,Expert,M,33.04,2022,Sqare Enix,High
+Horror,Xbox,7.4,7.0,4.3,Hard,M,59.34,2022,Ubsoft,Medium
+Sports,PC,6.8,6.2,6.9,Expert,T,59.44,2022,Square Enix,Medium
+RPG,Xbox,8.8,7.9,4.5,Expert,T,37.94,2024,Square Enix,Medium
+Puzle,Mobile,5.4,6.1,7.8,Hard,M,63.43,2021,Capcom,Medium
+Acrion,PlayStation,8.3,9.3,5.6,Easy,E,40.53,2019,EA,High
+Puzle,Mobile,5.9,8.1,6.0,Expert,E,53.8,2020,Ubisoft,Medium
+Horor,Mobile,9.4,8.2,6.3,Expert,M,62.31,2023,EAA,High
+Sports,Switch,7.1,6.0,6.9,Normal,T,49.5,2022,Ubisoft,Medium
+Horor,PlayStation,7.7,6.5,7.2,Expert,M,56.82,2024,Capcom,Medium
+Puzzle,Mobile,8.1,4.6,8.6,Hard,M,42.25,2022,Capcom,Medium
+Puzle,Mobile,4.6,6.3,6.4,Normal,T,47.05,2023,EAA,Medium
+Puzzle,PlayStation,6.5,4.9,7.8,Easy,M,46.91,2023,EA,Medium
+Action,PlayStation,,9.6,10.8,Normal,M,38.8,2025,EAA,
+Horor,Mobile,8.8,7.1,7.7,Hard,M,47.35,2019,EAA,High
+Acrion,PlayStation,7.9,7.3,7.0,Hard,T,26.77,2022,Sqare Enix,Medium
+Puzle,Mobile,5.5,,6.2,Normal,E,42.63,2023,EA,Medium
+Horror,Mobile,8.4,,6.9,Easy,E,45.73,2021,Square Enix,High
+Sports,Switch,13.829115647622668,11.9,6.0,Normal,T,46.16,2021,Sqare Enix,
+RPG,PC,7.6,,7.5,Easy,E,46.38,2022,Ubsoft,High
+Acrion,Mobile,9.3,5.7,7.3,Normal,M,49.07,2024,EA,Medium
+Acrion,Xbox,6.5,8.1,4.4,Hard,E,57.19,2023,Capcom,Medium
+Puzzle,PC,6.7,1.9,7.2,Expert,M,63.12,2025,Sqare Enix,Medium
+Horor,PC,3.8,7.1,8.6,Expert,E,40.25,2019,EA,Medium
+Puzle,PC,8.9,6.3,6.7,Easy,T,31.95,2019,Ubisoft,Medium
+Puzle,Switch,8.0,5.0,6.4,Easy,E,34.37,2024,EAA,Medium
+Action,Mobile,5.0,8.0,5.4,Easy,E,42.69,2025,Ubsoft,Medium
+Action,Switch,4.9,7.1,4.8,Hard,E,44.72,2019,Square Enix,Medium
+Sports,Mobile,6.2,3.4,8.3,Normal,T,38.45,2025,EAA,Medium
+Puzzle,Switch,8.7,5.7,7.0,Hard,E,30.56,2018,Ubisoft,Medium
+Acrion,Switch,7.0,1.2,8.2,Expert,T,43.16,2022,Ubisoft,Medium
+Puzle,Xbox,6.3,7.6,9.2,Easy,M,52.72,2019,Ubsoft,High
+Horror,Switch,6.0,7.6,8.4,Normal,E,58.93,2021,Square Enix,Medium
+Puzzle,PlayStation,5.9,5.4,6.5,Expert,T,41.64,2023,Capcom,Medium
+Sports,Xbox,4.6,8.1,7.4,Expert,T,43.81,2025,Sqare Enix,Medium
+Sports,Switch,5.7,4.4,6.4,Expert,E,36.1,2025,Square Enix,Medium
+Puzzle,PC,5.9,5.1,6.3,Hard,M,49.53,2020,EA,Medium
+Sports,PlayStation,8.5,7.8,7.6,Easy,T,37.27,2024,Ubisoft,High
+Puzzle,PlayStation,7.3,5.6,6.1,Expert,E,58.6,2020,EA,Medium
+RPG,PlayStation,6.3,6.9,4.3,Easy,M,23.21,2019,Capcom,Medium
+Puzzle,Xbox,11.0,5.9,6.0,Hard,T,44.61,2020,EA,High
+Horor,Switch,6.5,6.2,6.8,Expert,T,54.52,2020,Square Enix,Medium
+Puzzle,Switch,9.3,6.3,9.2,Hard,M,52.76,2018,EA,High
+Sports,PC,9.9,5.6,6.6,Hard,M,90.4,2025,Capcom,Medium
+Puzle,PC,5.1,7.6,7.9,Easy,E,55.25,2021,Capcom,Medium
+Horor,PlayStation,7.6,5.7,7.0,Expert,E,34.94,2024,Capcom,Medium
+Sports,PC,6.7,7.0,8.8,Hard,T,48.57,2021,Square Enix,Medium
+Action,Xbox,6.6,5.5,8.7,Expert,M,23.36,2018,Capcom,Medium
+Action,Switch,8.3,3.9,8.7,Easy,M,48.79,2018,Ubisoft,Medium
+Puzle,PlayStation,6.6,8.8,4.9,Hard,M,37.5,2020,EAA,Medium
+Puzle,PC,6.8,8.0,7.5,Easy,T,63.73,2022,Capcom,Medium
+Horor,Xbox,7.2,11.6,8.2,Expert,M,41.76,2025,EA,High
+RPG,Xbox,6.9,4.9,7.7,Expert,M,48.25,2023,Sqare Enix,Medium
+Puzle,PC,5.7,6.6,8.0,Easy,T,40.47,2025,EA,Medium
+Action,Switch,8.7,6.7,7.3,Normal,E,76.08,2023,Sqare Enix,High
+Puzzle,PC,9.1,9.0,6.2,Hard,E,45.18,2020,EA,High
+Sports,PlayStation,8.0,6.0,5.0,Expert,T,77.49,2023,Square Enix,Medium
+Action,PC,6.9,4.7,6.4,Expert,M,62.21,2018,EA,Medium
+Action,Xbox,,9.4,10.7,Hard,T,57.23,2021,Square Enix,
+RPG,PC,6.4,6.4,6.6,Easy,E,55.53,2023,Square Enix,Medium
+Horor,Switch,11.0,8.8,4.7,Easy,E,55.91,2025,Capcom,High
+Horor,Mobile,8.9,8.5,8.2,Easy,T,21.08,2024,Ubisoft,High
+Acrion,PC,6.2,6.9,8.3,Normal,T,45.82,2020,Sqare Enix,Medium
+RPG,Switch,7.7,6.7,8.9,Normal,E,62.68,2022,Capcom,High
+Puzzle,Switch,7.0,6.2,7.8,Expert,T,49.27,2020,Capcom,Medium
+Horor,Xbox,8.4,7.0,8.3,Easy,E,28.92,2019,EAA,High
+Sports,Switch,8.3,8.7,9.6,Hard,T,49.21,2020,Square Enix,High
+Puzle,Switch,9.1,5.4,6.2,Expert,T,75.56,2018,Square Enix,Medium
+RPG,Switch,6.2,7.2,6.0,Hard,T,68.7,2021,Sqare Enix,Medium
+Puzle,Switch,7.7,4.8,5.8,Expert,E,49.07,2021,EA,Medium
+Action,PlayStation,4.9,5.0,6.9,Normal,T,-9.053905117706314,2024,EA,Medium
+Sports,PlayStation,5.6,6.9,9.1,Expert,E,44.5,2023,Capcom,Medium
+Sports,Xbox,8.8,3.1,7.9,Normal,E,24.44,2018,Ubsoft,Medium
+Action,PC,6.1,11.1,7.8,Expert,T,36.13,2019,Ubsoft,High
+RPG,Switch,6.2,4.6,4.8,Easy,T,73.44,2018,EA,Medium
+Action,PC,7.5,6.9,6.3,Hard,E,45.89,2020,Ubsoft,Medium
+Puzle,PC,8.5,9.3,4.8,Easy,E,46.35,2018,EAA,High
+Acrion,Xbox,5.9,5.3,8.7,Expert,M,-8.247460267697825,2018,EA,Medium
+Sports,Switch,2.3,2.4,9.3,Expert,E,78.56,2024,Square Enix,Low
+Horror,Switch,6.2,6.1,8.2,Expert,M,74.39,2019,Capcom,Medium
+Horror,Mobile,9.3,5.3,5.9,Normal,M,83.28,2020,Ubisoft,Medium
+Puzle,PC,8.0,2.4,9.1,Hard,M,47.61,2022,Capcom,Medium
+Puzzle,PC,9.5,7.6,6.9,Hard,T,54.43,2024,EA,High
+Horor,PlayStation,5.8,7.4,5.6,Expert,T,27.25,2022,EAA,Medium
+Action,Mobile,5.0,9.3,5.9,Expert,E,72.15,2024,EA,Medium
+Action,PlayStation,8.2,4.8,6.6,Normal,M,32.48,2021,Capcom,Medium
+Puzzle,PlayStation,7.9,3.8,7.3,Easy,T,53.25,2025,EAA,Medium
+Puzzle,PlayStation,8.0,6.2,7.0,Easy,T,33.54,2024,EAA,Medium
+Puzle,Xbox,8.9,6.8,5.4,Hard,T,41.17,2023,EAA,Medium
+Puzle,Xbox,8.1,8.8,8.8,Normal,T,37.44,2018,Sqare Enix,High
+Puzzle,PlayStation,8.1,9.8,7.0,Expert,T,40.88,2021,EA,High
+Sports,Mobile,8.6,9.4,6.3,Hard,M,41.91,2019,Ubsoft,High
+Puzle,PC,8.3,7.6,8.6,Normal,M,41.78,2022,Ubsoft,High
+Acrion,Mobile,8.8,8.6,5.7,Easy,M,62.5,2025,EA,High
+Puzle,Switch,9.0,5.7,5.1,Normal,M,33.43,2025,EA,Medium
+Action,Xbox,9.8,7.3,8.9,Easy,E,53.31,2024,Sqare Enix,High
+Puzle,PC,6.5,4.6,9.7,Normal,M,68.27,2018,Ubsoft,Medium
+Sports,PC,8.2,7.1,6.6,Hard,T,42.3,2019,EA,Medium
+Puzzle,Switch,6.9,,7.1,Easy,M,39.23,2023,EA,Medium
+Action,Switch,6.2,10.4,5.7,Hard,E,46.54,2019,Sqare Enix,Medium
+Puzle,PlayStation,6.5,6.5,7.2,Hard,T,67.7,2018,Sqare Enix,Medium
+Sports,Xbox,8.2,7.2,6.6,Easy,M,52.91,2023,Capcom,Medium
+Acrion,Xbox,,,7.1,Easy,M,42.03,2019,Sqare Enix,Medium
+Puzle,Mobile,8.1,6.1,7.7,Expert,M,57.26,2023,Ubisoft,Medium
+Sports,PlayStation,7.2,5.4,5.8,Expert,T,33.47,2024,Ubsoft,Medium
+Acrion,PlayStation,7.5,9.6,6.7,Expert,T,60.22,2024,Capcom,High
+Puzzle,PlayStation,8.7,5.0,4.9,Hard,E,56.13,2018,Ubisoft,Medium
+Puzle,PlayStation,5.3,4.3,6.7,Hard,T,45.38,2018,EA,Medium
+Acrion,Xbox,7.5,8.4,7.1,Expert,T,37.42,2023,EA,High
+Action,Xbox,7.6,9.3,7.5,Hard,M,36.7,2020,Capcom,High
+Puzzle,PlayStation,8.6,6.1,7.5,Hard,T,58.02,2021,Sqare Enix,Medium
+Action,Mobile,5.5,6.1,8.4,Easy,M,68.43,2025,EAA,Medium
+Horror,PC,9.7,7.6,5.2,Easy,M,40.44,2019,EAA,Medium
+RPG,PC,13.860500079267553,5.6,5.3,Hard,T,56.88,2019,EA,High
+Puzle,Mobile,7.9,5.4,7.9,Expert,E,18.69,2020,EAA,Medium
+Acrion,PlayStation,6.9,8.8,4.5,Normal,E,-5.819969773472408,2020,Square Enix,Medium
+RPG,Xbox,8.3,8.2,7.4,Expert,T,49.53,2020,Capcom,High
+RPG,PC,7.6,,5.7,Normal,E,36.35,2022,Ubisoft,Medium
+Acrion,Switch,9.3,4.5,9.2,Expert,M,35.95,2022,Capcom,High
+Puzzle,Switch,,6.0,7.5,Easy,M,39.98,2023,Ubsoft,Medium
+Puzle,Mobile,7.8,7.6,6.9,Hard,T,54.38,2022,Sqare Enix,Medium
+Horror,PlayStation,8.1,5.1,8.8,Hard,E,47.19,2024,Sqare Enix,Medium
+Action,PC,7.2,8.3,5.8,Easy,E,16.43,2024,Capcom,Medium
+Sports,PlayStation,6.9,9.4,6.1,Normal,M,18.19,2018,EA,Medium
+Action,PC,7.0,5.8,5.6,Normal,T,40.9,2025,EA,Medium
+Sports,Mobile,7.8,7.1,6.1,Normal,E,56.87,2023,Square Enix,Medium
+Action,Mobile,4.8,9.9,7.3,Easy,T,8.79,2025,Square Enix,Medium
+Acrion,Switch,8.9,10.6,7.8,Normal,E,42.5,2019,Sqare Enix,High
+Horror,PlayStation,6.8,8.5,8.4,Easy,M,42.11,2021,Square Enix,High
+Puzle,Switch,7.7,8.2,4.8,Expert,M,70.83,2018,Ubisoft,Medium
+Sports,PlayStation,8.1,5.3,7.0,Expert,T,44.22,2019,Square Enix,Medium
+Puzle,Switch,6.7,7.7,5.8,Easy,M,55.74,2019,Ubisoft,Medium
+Puzle,Xbox,,8.1,6.9,Hard,E,52.12,2023,Square Enix,Medium
+Puzle,Xbox,4.4,6.6,10.2,Expert,M,18.04,2020,Sqare Enix,Medium
+Horor,Xbox,8.6,5.8,7.6,Normal,T,61.52,2020,Sqare Enix,Medium
+Puzzle,Xbox,9.1,4.4,8.4,Easy,T,53.23,2025,Ubisoft,Medium
+Action,PC,4.9,3.5,9.7,Normal,T,57.62,2018,Capcom,Medium
+Puzle,Xbox,6.9,3.1,8.7,Normal,E,108.89,2020,Sqare Enix,Medium
+Action,Mobile,5.7,8.2,6.6,Hard,E,18.74,2019,Capcom,Medium
+Puzle,Mobile,7.2,7.3,5.5,Normal,E,75.87,2020,EA,Medium
+Sports,PC,8.5,6.0,7.2,Hard,E,45.69,2022,Ubisoft,Medium
+Puzzle,Xbox,9.0,6.3,6.5,Expert,E,54.31,2020,EAA,Medium
+Puzzle,Xbox,9.2,7.4,5.2,Easy,M,49.32,2019,Sqare Enix,Medium
+Acrion,Xbox,9.5,6.7,7.5,Normal,E,43.64,2025,Ubsoft,High
+Horor,Switch,7.2,4.3,7.5,Easy,E,41.45,2023,EA,Medium
+Acrion,PlayStation,5.8,8.8,9.5,Normal,M,54.94,2018,Capcom,High
+Acrion,Switch,7.3,7.6,6.7,Easy,E,27.24,2021,Sqare Enix,Medium
+Acrion,PlayStation,8.4,7.5,7.6,Normal,T,61.26,2020,Ubisoft,High
+Acrion,Xbox,5.7,8.7,6.3,Normal,E,43.76,2024,EAA,Medium
+Acrion,Xbox,10.0,5.4,8.3,Normal,E,-18.989852152343868,2024,Square Enix,High
+Horror,Switch,8.8,9.4,7.0,Normal,T,43.25,2025,EAA,High
+Puzzle,Switch,7.2,6.7,5.7,Normal,T,68.86,2019,Ubsoft,Medium
+Acrion,PlayStation,6.4,8.8,7.2,Normal,T,41.97,2021,Capcom,Medium
+Puzle,Mobile,6.5,8.5,7.7,Normal,T,55.38,2021,EA,High
+Puzzle,PlayStation,7.6,4.9,7.5,Normal,E,39.04,2022,EAA,Medium
+Puzzle,Switch,7.2,8.0,8.6,Normal,T,61.37,2021,Ubisoft,High
+RPG,Switch,8.9,7.7,5.3,Easy,T,60.28,2024,Ubsoft,Medium
+Horror,PC,7.0,,6.1,Hard,M,77.73,2023,Ubisoft,Medium
+Acrion,Switch,8.3,6.8,8.0,Normal,T,47.37,2019,Sqare Enix,High
+Action,PC,7.5,6.8,6.3,Hard,T,60.03,2019,Square Enix,Medium
+Sports,Mobile,7.9,8.6,7.5,Normal,M,-14.745581128773944,2020,EA,High
+Horor,PlayStation,7.2,8.2,4.1,Normal,M,69.44,2020,Ubisoft,Medium
+Puzle,PlayStation,8.6,7.1,10.7,Easy,E,39.22,2020,Capcom,High
+Action,PC,,4.0,6.8,Expert,M,61.18,2024,Sqare Enix,Medium
+Horror,PlayStation,8.2,8.0,8.8,Expert,E,47.08,2024,Sqare Enix,High
+Sports,Switch,8.4,8.4,6.8,Easy,M,49.04,2025,EA,High
+Horror,Xbox,6.1,11.6,7.7,Hard,M,51.38,2024,Sqare Enix,High
+Puzle,PC,8.0,9.2,9.1,Expert,E,53.78,2024,Capcom,High
+Puzzle,PlayStation,9.4,3.2,8.7,Easy,M,48.26,2024,Ubisoft,Medium
+Sports,PC,8.2,,6.9,Easy,E,53.22,2024,EA,High
+Puzzle,PC,6.0,10.6,7.0,Expert,M,73.67,2023,Sqare Enix,High
+Puzle,Xbox,7.4,8.2,8.5,Hard,T,64.78,2024,Sqare Enix,High
+Action,Switch,8.1,7.7,10.2,Easy,M,63.04,2025,Capcom,High
+Puzle,PC,6.4,8.8,7.4,Normal,E,43.17,2021,Square Enix,High
+Action,PlayStation,5.5,5.8,9.7,Hard,M,36.66,2021,Square Enix,Medium
+Sports,Mobile,7.0,8.0,6.9,Hard,E,64.33,2022,EAA,Medium
+Sports,PC,6.4,,8.4,Expert,E,63.14,2023,Sqare Enix,Medium
+Acrion,PC,7.5,7.0,8.6,Expert,T,72.09,2020,Ubisoft,High
+Horror,Xbox,5.1,8.7,6.7,Normal,T,40.94,2018,EA,Medium
+Acrion,Switch,8.3,5.1,6.2,Easy,E,46.56,2024,Sqare Enix,Medium
+Horror,Mobile,6.5,9.6,8.7,Expert,M,25.41,2022,Ubsoft,High
+Acrion,PlayStation,9.0,6.2,6.5,Expert,E,44.11,2018,EA,Medium
+Puzzle,Mobile,7.1,7.5,6.0,Hard,E,64.95,2025,EAA,Medium
+Sports,PlayStation,7.5,4.2,6.3,Expert,M,43.0,2021,Square Enix,Medium
+Action,Switch,7.2,8.4,6.5,Expert,M,59.61,2022,Sqare Enix,Medium
+Horror,PlayStation,6.5,9.9,8.3,Expert,M,47.14,2025,Capcom,High
+Puzle,Xbox,11.2,6.0,7.9,Expert,M,54.86,2022,Ubsoft,High
+Horror,Xbox,6.8,4.8,8.1,Hard,E,32.78,2019,Sqare Enix,Medium
+Action,Xbox,9.0,7.6,7.7,Normal,E,51.28,2025,EAA,High
+Acrion,Xbox,12.786905874810563,9.9,6.4,Normal,T,5.13,2021,Ubisoft,High
+Horror,Mobile,8.1,4.1,8.1,Easy,E,47.2,2021,Ubsoft,Medium
+Horor,Switch,8.2,4.8,8.7,Expert,M,25.54,2023,EAA,Medium
+Puzzle,PlayStation,7.5,6.1,8.0,Hard,T,68.09,2022,Sqare Enix,Medium
+Sports,PlayStation,6.6,5.4,7.8,Easy,M,61.66,2024,Ubisoft,Medium
+Action,Xbox,7.1,5.4,6.2,Easy,E,57.0,2021,Ubsoft,Medium
+Sports,Xbox,6.9,2.8,7.5,Normal,T,72.82,2022,Ubisoft,Medium
